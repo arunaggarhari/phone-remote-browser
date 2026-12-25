@@ -1,0 +1,3 @@
+# Termux (Android) cannot easily build PyAV, mss or pynput.
+# The phone stream falls back to adb screencap automatically.
+Pillow>=10

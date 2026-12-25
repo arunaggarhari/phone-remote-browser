@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+scrcpy-server.jar
+.phone-remote-token
+*.log

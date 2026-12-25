@@ -1,0 +1,4 @@
+av>=12
+Pillow>=10
+mss>=9
+pynput>=1.7
